@@ -1,7 +1,7 @@
 import pymongo
 
 # Establishing a connection to MongoDB
-client = pymongo.MongoClient("mongodb+srv://vishantsingh781:Vishant1234@cluster0.8ol2xh2.mongodb.net/?retryWrites=true&w=majority")
+client = pymongo.MongoClient("")
 db = client["mydatabase"]  # Replace 'mydatabase' with your preferred database name
 collection = db["students"]  # Replace 'students' with your preferred collection name
 
